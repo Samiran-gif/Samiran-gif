@@ -28,11 +28,11 @@ I'm a Computer Science student who enjoys building useful products, understandin
 - Secure backend systems and applied cybersecurity
 - Probability, statistics, and differential privacy
 
-## Activity
+## Engineering Approach
 
-<div align="center">
-  <img src="./contrib-heatmap.svg" width="100%" alt="GitHub contribution heatmap">
-</div>
+- **Security first:** Authentication, access control, and privacy.
+- **Build for reliability:** Testing, validation, and maintainable code.
+- **Solve real problems:** Turn everyday challenges into useful products.
 
 ---
 
