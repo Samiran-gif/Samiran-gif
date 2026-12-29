@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Samiran — Building useful software</title>
+  <desc id="desc">A charcoal developer terminal with a warm orange accent and abstract circuit lines.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#171C22"/>
+      <stop offset="1" stop-color="#111315"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="55%" r="78%">
+      <stop stop-color="#B86745" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#B86745" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#B7C1CB" stroke-opacity=".07"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="1198" height="338" rx="22" fill="url(#bg)" stroke="#34383B" stroke-width="2"/>
+  <rect x="2" y="52" width="1196" height="264" fill="url(#glow)"/>
+  <rect x="2" y="52" width="1196" height="264" fill="url(#grid)"/>
+  <path d="M2 51H1198" stroke="#383D42"/>
+  <circle cx="25" cy="26" r="5" fill="#DF895F"/>
+  <circle cx="43" cy="26" r="5" fill="#A6AAA7"/>
+  <circle cx="61" cy="26" r="5" fill="#56616B"/>
+  <text x="90" y="31" fill="#B7C1CB" font-family="monospace" font-size="15">samiran / workspace</text>
+  <text x="1165" y="31" text-anchor="end" fill="#DF895F" font-family="monospace" font-size="13">~/build</text>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="66" y="104" font-size="17" font-weight="700" fill="#DF895F" letter-spacing="4">HELLO, WORLD.</text>
+    <text x="60" y="193" font-size="92" font-weight="700" letter-spacing="-4" fill="#F7E6D4">Samiran<tspan fill="#DF895F">.</tspan></text>
+    <text x="66" y="236" font-size="30" fill="#D2D5D8">Building useful software.</text>
+    <text x="66" y="283" font-size="19" fill="#B7C1CB" font-family="monospace">software engineering  /  systems  /  research</text>
+  </g>
+
+  <g transform="translate(840 85)">
+    <rect x="0" y="0" width="295" height="208" rx="14" fill="#14191D" stroke="#594137"/>
+    <path d="M20 51H275" stroke="#31393F"/>
+    <text x="20" y="32" fill="#DF895F" font-family="monospace" font-size="16">focus.log</text>
+    <g font-family="monospace" font-size="16" fill="#D2D5D8">
+      <text x="20" y="81" fill="#DF895F">&gt;</text><text x="43" y="81">build products</text>
+      <text x="20" y="116" fill="#DF895F">&gt;</text><text x="43" y="116">solve problems</text>
+      <text x="20" y="151" fill="#DF895F">&gt;</text><text x="43" y="151">keep learning</text>
+      <rect x="20" y="176" width="9" height="15" rx="1" fill="#DF895F"/>
+    </g>
+  </g>
+</svg>
