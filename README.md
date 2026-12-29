@@ -1,5 +1,7 @@
 <div align="center">
   <img src="./assets/profile-header.svg" width="100%" alt="Samiran — Building useful software">
+
+  <a href="https://www.linkedin.com/in/samiran-kabde-684a72431/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </div>
 
 <br>
@@ -25,6 +27,8 @@ A hackathon project that combines sensor data, anomaly detection, and maintenanc
 [Project website](https://aqua-trace-eta.vercel.app/)
 
 ## Independent research
+
+[![ORCID](https://img.shields.io/badge/ORCID-Research_Profile-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-3226-9900)
 
 <img src="./assets/research-project.svg" width="100%" alt="Differential Privacy and Statistical Optimization — manuscript prepared, internal mathematical validation completed; independent peer review pending">
 
