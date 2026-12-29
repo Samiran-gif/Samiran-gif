@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="270" viewBox="0 0 960 270" role="img" aria-labelledby="title desc">
+  <title id="title">Independent research in differential privacy and statistical optimization</title>
+  <desc id="desc">A photo-free research card showing the standard bias-variance decomposition and an illustrative minimax optimization diagram, not numerical research findings.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#15191D"/><stop offset="1" stop-color="#17312F"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="88%" cy="35%" r="65%">
+      <stop stop-color="#56BFAF" stop-opacity=".16"/><stop offset="1" stop-color="#56BFAF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#8CCFC1" stroke-opacity=".12"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="958" height="268" rx="16" fill="url(#bg)" stroke="#39645F"/>
+  <rect x="2" y="2" width="956" height="266" rx="15" fill="url(#halo)"/>
+  <rect x="573" y="2" width="385" height="266" rx="15" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="34" y="43" fill="#86D6C6" font-size="15" font-weight="700" letter-spacing="2.5">INDEPENDENT RESEARCH</text>
+    <text x="32" y="105" fill="#EDF4EC" font-size="47" font-weight="700" letter-spacing="-1.5">Differential <tspan fill="#86D6C6">Privacy</tspan></text>
+    <text x="35" y="143" fill="#C5DDD6" font-size="29" font-weight="500">&amp; Statistical Optimization</text>
+    <text x="35" y="173" fill="#ADC2BD" font-size="18">Mathematics  /  Privacy  /  Statistical inference</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">
+    <rect x="35" y="192" width="187" height="29" rx="5" fill="#21423A" stroke="#3D7564"/>
+    <circle cx="49" cy="206.5" r="4" fill="#86D6C6"/>
+    <text x="60" y="211" fill="#CBEADB">MANUSCRIPT PREPARED</text>
+    <rect x="231" y="192" width="251" height="29" rx="5" fill="#21423A" stroke="#3D7564"/>
+    <circle cx="245" cy="206.5" r="4" fill="#86D6C6"/>
+    <text x="256" y="211" fill="#CBEADB">INTERNAL VALIDATION COMPLETE</text>
+    <text x="35" y="247" fill="#9CAFA9" font-weight="400" font-size="14">Independent peer review and publication pending.</text>
+  </g>
+  <g transform="translate(596 23)">
+    <rect x="0" y="0" width="328" height="225" rx="12" fill="#121C20" stroke="#45706B"/>
+    <text x="18" y="27" font-family="monospace" font-size="12" font-weight="700" fill="#86D6C6" letter-spacing="1">MATHEMATICAL FOUNDATIONS</text>
+    <path d="M18 40H310" stroke="#31504D"/>
+    <text x="22" y="76" font-family="DejaVu Sans, Arial, sans-serif" font-size="27" font-weight="700" fill="#EDF4EC">MSE <tspan fill="#86D6C6">=</tspan> Var + Bias²</text>
+    <g transform="translate(24 91)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0V101H279" stroke="#58807C" stroke-width="1.2"/>
+      <path d="M0 32H279M0 65H279M70 0V101M140 0V101M210 0V101" stroke="#486C66" stroke-width="1" stroke-opacity=".42"/>
+      <path d="M12 12C44 43 79 87 129 88C187 89 223 44 266 11" stroke="#86D6C6" stroke-width="2.5"/>
+      <path d="M129 88V101" stroke="#F4C579" stroke-width="1.7" stroke-dasharray="3 3"/>
+      <circle cx="129" cy="88" r="5" fill="#F4C579" stroke="#121C20" stroke-width="1.5"/>
+      <text x="148" y="79" font-size="13" font-family="DejaVu Sans, Arial, sans-serif" fill="#F4C579">min</text>
+      <text x="256" y="95" font-size="13" font-family="DejaVu Sans, Arial, sans-serif" fill="#B0CECA">θ</text>
+    </g>
+    <text x="24" y="214" fill="#A7BDB9" font-size="11.5" font-family="monospace">ILLUSTRATIVE OPTIMIZATION CURVE</text>
+  </g>
+</svg>

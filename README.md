@@ -24,22 +24,15 @@ A hackathon project that combines sensor data, anomaly detection, and maintenanc
 
 [Project website](https://aqua-trace-eta.vercel.app/)
 
-## Independent Research
+## Independent research
 
-### Differential Privacy & Statistical Optimization
-
-**Status:** Manuscript prepared | Internal mathematical validation completed
+<img src="./assets/research-project.svg" width="100%" alt="Differential Privacy and Statistical Optimization — manuscript prepared, internal mathematical validation completed; independent peer review pending">
 
 Research on improving the statistical accuracy of privacy-preserving mechanisms through mathematical analysis and optimization.
 
-**Research focus**
-- Differential privacy
-- Minimax optimization
-- Bias-MSE trade-offs
-- Convex optimization
-- Theoretical guarantees
+**Research focus:** Differential privacy · Minimax optimization · Bias–MSE trade-offs · Convex optimization · Theoretical guarantees
 
-*Publication and independent peer review pending.*
+*Manuscript prepared. Internal mathematical validation completed. Publication and independent peer review pending.*
 
 ## Currently Learning
 
