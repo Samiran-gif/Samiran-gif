@@ -8,27 +8,43 @@ I'm a Computer Science student who enjoys building useful products, understandin
 
 ## Selected projects
 
-| Project | What I'm building |
-| :--- | :--- |
-| **[CampusSaathi](https://github.com/Samiran-gif/CampusSaathi)** | A student marketplace and campus community platform. Working on secure authentication, real-time interactions, and a mobile-first experience. [Website](https://campussaathi.pages.dev/) |
-| **[AquaTrace](https://aqua-trace-eta.vercel.app/)** | A hackathon project for urban water intelligence, combining sensor data, anomaly detection, and maintenance workflows. |
-| **Differential privacy research** | Exploring mathematical approaches to statistical privacy, bias reduction, and rigorous algorithm evaluation. Work in progress. |
+<a href="https://github.com/Samiran-gif/CampusSaathi"><img src="./assets/campussaathi-project.svg" width="100%" alt="CampusSaathi — a student marketplace and campus community platform"></a>
 
-## Technologies
+A student marketplace and campus community platform. Working on secure authentication, real-time interactions, and a mobile-first experience.
 
-**Languages:** Python · C++ · TypeScript · SQL
+[Repository](https://github.com/Samiran-gif/CampusSaathi) · [Website](https://campussaathi.pages.dev/)
 
-**Web & backend:** React · Vite · FastAPI · Supabase · PostgreSQL
+<br>
 
-**Tools:** Git · GitHub Actions · Linux · Docker
+<a href="https://aqua-trace-eta.vercel.app/"><img src="./assets/aquatrace-project.svg" width="100%" alt="AquaTrace — urban water intelligence platform"></a>
 
-## Currently exploring
+A hackathon project that combines sensor data, anomaly detection, and maintenance workflows for urban water networks.
 
-- Computer science fundamentals and object-oriented programming
-- Secure backend systems and applied cybersecurity
-- Probability, statistics, and differential privacy
+**Codeverse 2.0:** Ranked 32nd out of 196 teams.
 
-## Engineering Approach
+[Project website](https://aqua-trace-eta.vercel.app/)
+
+## Research & learning
+
+- Exploring differential privacy, bias reduction, and rigorous algorithm evaluation.
+- Studying computer science fundamentals and object-oriented programming.
+- Learning secure backend systems, applied cybersecurity, probability, and statistics.
+
+## Tech stack
+
+**Languages**
+
+<img src="./assets/tech/python.svg" alt="Python" height="34"> <img src="./assets/tech/cpp.svg" alt="C++" height="34"> <img src="./assets/tech/typescript.svg" alt="TypeScript" height="34"> <img src="./assets/tech/sql.svg" alt="SQL" height="34">
+
+**Web & backend**
+
+<img src="./assets/tech/react.svg" alt="React" height="34"> <img src="./assets/tech/vite.svg" alt="Vite" height="34"> <img src="./assets/tech/fastapi.svg" alt="FastAPI" height="34"> <img src="./assets/tech/supabase.svg" alt="Supabase" height="34"> <img src="./assets/tech/postgresql.svg" alt="PostgreSQL" height="34">
+
+**Tools**
+
+<img src="./assets/tech/git.svg" alt="Git" height="34"> <img src="./assets/tech/github-actions.svg" alt="GitHub Actions" height="34"> <img src="./assets/tech/linux.svg" alt="Linux" height="34"> <img src="./assets/tech/docker.svg" alt="Docker" height="34">
+
+## Engineering approach
 
 - **Security first:** Authentication, access control, and privacy.
 - **Build for reliability:** Testing, validation, and maintainable code.

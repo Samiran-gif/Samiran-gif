@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" role="img" aria-labelledby="title desc">
+  <title id="title">AquaTrace project showcase</title>
+  <desc id="desc">A blue and charcoal project card with a conceptual connected water network, not actual live sensor readings.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#15191D"/><stop offset="1" stop-color="#182F40"/>
+    </linearGradient>
+    <pattern id="grid" width="27" height="27" patternUnits="userSpaceOnUse">
+      <path d="M27 0H0V27" fill="none" stroke="#75BCE7" stroke-opacity=".12"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="958" height="248" rx="16" fill="url(#bg)" stroke="#3A637B"/>
+  <path d="M586 2H944Q958 2 958 16V234Q958 248 944 248H586Z" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="34" y="46" font-size="15" fill="#75BCE7" font-weight="700" letter-spacing="2.5">URBAN WATER INTELLIGENCE</text>
+    <text x="32" y="107" font-size="53" font-weight="700" letter-spacing="-1.6" fill="#EAF5FC">Aqua<tspan fill="#75BCE7">Trace</tspan></text>
+    <text x="35" y="144" font-size="23" fill="#CBDCE6">Making water networks more observable.</text>
+  </g>
+  <g font-family="monospace" font-size="15" fill="#AEDDF3">
+    <rect x="35" y="178" width="86" height="32" rx="6" fill="#173445" stroke="#3A637B"/><text x="78" y="199" text-anchor="middle">Python</text>
+    <rect x="130" y="178" width="100" height="32" rx="6" fill="#173445" stroke="#3A637B"/><text x="180" y="199" text-anchor="middle">FastAPI</text>
+    <rect x="239" y="178" width="110" height="32" rx="6" fill="#173445" stroke="#3A637B"/><text x="294" y="199" text-anchor="middle">Analytics</text>
+  </g>
+  <g fill="none" stroke="#4D9EC5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M645 51H748V127H875V199 M651 188H748V127 M875 51V127"/>
+    <path d="M645 51V188" stroke-dasharray="6 7" opacity=".55"/>
+    <path d="M748 51H875" stroke-dasharray="6 7" opacity=".55"/>
+  </g>
+  <g fill="#152733" stroke="#75BCE7" stroke-width="2">
+    <circle cx="645" cy="51" r="18"/><circle cx="651" cy="188" r="18"/>
+    <circle cx="875" cy="51" r="18"/><circle cx="875" cy="199" r="18"/>
+    <circle cx="748" cy="127" r="39"/>
+  </g>
+  <g stroke="#9CD9F6" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M748 102C738 115 733 121 733 133a15 15 0 0 0 30 0c0-12-5-18-15-31z"/>
+    <path d="M639 51h12 M645 45v12 M645 188h12 M651 182v12 M869 51h12 M875 45v12 M869 199h12 M875 193v12"/>
+  </g>
+  <g fill="#75BCE7"><circle cx="748" cy="51" r="5"/><circle cx="875" cy="127" r="5"/></g>
+</svg>
